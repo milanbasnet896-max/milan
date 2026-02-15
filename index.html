@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Poem Video Showcase</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="video-stage" id="videoStage" aria-live="polite">
+      <div class="overlay"></div>
+      <section class="content">
+        <p class="stanza-label">Stanza <span id="stanzaNumber">1</span></p>
+        <blockquote id="stanzaText" class="stanza-text"></blockquote>
+      </section>
+      <footer class="controls">
+        <button id="togglePlayback" class="btn" type="button" aria-pressed="false">Pause</button>
+        <div class="timeline" aria-hidden="true">
+          <div id="timelineProgress" class="timeline-progress"></div>
+        </div>
+        <p class="hint">Each stanza is displayed for 5 seconds.</p>
+      </footer>
+    </main>
+
+    <script src="poem-data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
